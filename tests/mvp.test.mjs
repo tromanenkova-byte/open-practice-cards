@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { once } from 'node:events';
 import crypto from 'node:crypto';
 import fs from 'node:fs/promises';
 import http from 'node:http';
@@ -395,4 +396,76 @@ test('7. invalid museum manifest disables deck cleanly with notice', async () =>
   assert.equal(manifest.decks.museum_horizons, undefined);
   assert.ok(manifest.deckNotice?.ru);
   await fs.rm(tmpDir, { recursive: true, force: true });
+});
+
+test('8. a private draw survives reconnect during pause and reaches the host only on reveal', async (t) => {
+  const server = createServer();
+  await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve));
+  let reconnected;
+  t.after(async () => {
+    reconnected?.close();
+    server.closeAllConnections();
+    await new Promise((resolve) => server.close(resolve));
+  });
+  const base = 'http://127.0.0.1:' + server.address().port;
+  const { room, hostJar, clientJar } = await setupRoomAndClient(base, 'free_association');
+  const post = async (path, cookie, body) => {
+    const res = await fetch(base + '/api/rooms/' + room.roomId + path, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Cookie: cookie },
+      body: JSON.stringify(body)
+    });
+    assert.equal(res.status, 200);
+    return res.json();
+  };
+  const current = async (cookie, state) => {
+    const res = await fetch(base + '/api/session/current', { headers: { Cookie: cookie } });
+    assert.equal(res.status, 200);
+    const { snapshot } = await res.json();
+    assert.equal(snapshot.state, state);
+    return snapshot;
+  };
+
+  const stream = await openBufferedSse(base, room.roomId, 'client', clientJar);
+  let id;
+  try {
+    const draw = await post('/actions?role=client', clientJar, {
+      type: 'draw_private', mutationId: 'draw', deckId: 'life'
+    });
+    id = draw.privateObjectId;
+    assert.ok(id);
+  } finally {
+    stream.close();
+  }
+
+  for (const paused of [true, false]) {
+    await post('/pause?role=host', hostJar, { paused });
+    const state = paused ? 'paused' : 'active';
+    if (paused) {
+      reconnected = await openBufferedSse(base, room.roomId, 'client', clientJar);
+    }
+    // Wait for a complete SSE frame, accounting for frames already buffered on connect.
+    const findState = () => reconnected.events.find((e) => e.event === 'state' && e.data.state === state);
+    const signal = AbortSignal.timeout(3000);
+    while (!findState()) await once(reconnected.res, 'data', { signal });
+    const restored = findState().data;
+    assert.deepEqual(restored.privateItems.map((item) => item.id), [id]);
+    assert.deepEqual(restored.sharedObjects, []);
+
+    const client = await current(clientJar, state);
+    assert.deepEqual(client.privateItems.map((item) => item.id), [id]);
+    assert.deepEqual(client.sharedObjects, []);
+    const host = await current(hostJar, state);
+    assert.deepEqual(host.privateItems, []);
+    assert.deepEqual(host.sharedObjects, []);
+  }
+
+  await post('/actions?role=client', clientJar, {
+    type: 'reveal_private', mutationId: 'reveal', objectId: id
+  });
+  for (const cookie of [clientJar, hostJar]) {
+    const view = await current(cookie, 'active');
+    assert.deepEqual(view.privateItems, []);
+    assert.deepEqual(view.sharedObjects.map((item) => item.id), [id]);
+  }
 });
