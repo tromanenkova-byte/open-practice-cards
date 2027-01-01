@@ -30,6 +30,8 @@ const I18N = {
     leave: 'Покинуть комнату',
     pause: 'Пауза',
     resume: 'Продолжить',
+    phasePaused: 'Комната на паузе.',
+    phaseActive: 'Комната активна.',
     end: 'Завершить',
     copy: 'Копировать',
     rotate: 'Новый код',
@@ -88,6 +90,8 @@ const I18N = {
     leave: 'Leave room',
     pause: 'Pause',
     resume: 'Resume',
+    phasePaused: 'Room paused.',
+    phaseActive: 'Room active.',
     end: 'End',
     copy: 'Copy',
     rotate: 'New code',
@@ -286,11 +290,28 @@ function populateDeckSelects(preferredDeckId) {
   if (targetOpen) openDeckSel.value = targetOpen;
 }
 
+// A redraw replaces the controls. Follow the same object and action, never
+// its list index. If a lightbox is open, repair its return target instead.
+const focusKeys = new WeakMap();
+
+function rememberCardFocus(container, fallback) {
+  const current = state.modalReturnFocus || document.activeElement;
+  const key = container.contains(current) && focusKeys.get(current);
+  return () => {
+    if (!key) return;
+    const controls = container.querySelectorAll('button, [tabindex]');
+    const next = Array.from(controls).find(el => focusKeys.get(el) === key) || fallback;
+    if (state.modalReturnFocus === current) state.modalReturnFocus = next;
+    else if (document.activeElement === document.body) next.focus({ preventScroll: true });
+  };
+}
+
 function populateOpenGallery() {
   if (!state.catalog) return;
   const deckId = $('openDeckSelect').value;
   const deck = state.catalog.decks[deckId];
   const gallery = $('openCardGallery');
+  const restore = rememberCardFocus(gallery, $('openDeckSelect'));
   gallery.innerHTML = '';
   const cards = deck?.cards || [];
   if (!cards.some((c) => c.id === state.selectedCardId)) {
@@ -311,9 +332,11 @@ function populateOpenGallery() {
       state.selectedCardId = c.id;
       populateOpenGallery();
     };
+    focusKeys.set(btn, c.id);
     gallery.appendChild(btn);
   }
   $('viewSelectedOpenBtn').disabled = !state.selectedCardId;
+  restore();
 }
 
 function populateZones(techniqueId) {
@@ -393,6 +416,7 @@ function clearLocalSessionView(noticeText) {
   $('localNotesArea').value = '';
   $('privateList').innerHTML = '';
   $('board').innerHTML = '';
+  $('roomPhase').textContent = '';
   $('roomPanel').hidden = true;
   $('lobbyPanel').hidden = false;
   $('leaveBtn').hidden = true;
@@ -455,6 +479,7 @@ function renderPrivateList() {
   const snap = state.snapshot;
   if (!snap) return;
   const privList = $('privateList');
+  const restore = rememberCardFocus(privList, $('drawClosedBtn'));
   privList.innerHTML = '';
   for (const item of snap.privateItems || []) {
     const card = document.createElement('div');
@@ -483,9 +508,13 @@ function renderPrivateList() {
     skipBtn.textContent = I18N[state.locale].skip;
     skipBtn.onclick = () => postAction('return_object', { objectId: item.id });
 
+    focusKeys.set(viewBtn, item.id + ':view');
+    focusKeys.set(revealBtn, item.id + ':share');
+    focusKeys.set(skipBtn, item.id + ':skip');
     card.append(caption, viewBtn, revealBtn, skipBtn);
     privList.appendChild(card);
   }
+  restore();
 }
 
 function renderRoom() {
@@ -512,7 +541,7 @@ function renderRoom() {
   $('summaryArea').readOnly = !isHost;
   $('inviteBox').hidden = !isHost;
 
-  $('roomStateText').textContent = `Room ${snap.roomId.slice(0, 8)} · ${snap.state} · rev ${snap.sharedRevision}`;
+  $('roomStateText').textContent = `Room ${snap.roomId.slice(0, 8)} · rev ${snap.sharedRevision}`;
   $('clientStatusText').textContent = snap.client
     ? `Client: ${snap.client.alias} (${snap.client.connected ? 'online' : 'offline'})`
     : 'Client: —';
@@ -533,6 +562,7 @@ function renderRoom() {
   renderPrivateList();
 
   const board = $('board');
+  const restore = rememberCardFocus(board, board);
   board.innerHTML = '';
   for (const obj of snap.sharedObjects || []) {
     const el = document.createElement('div');
@@ -586,6 +616,8 @@ function renderRoom() {
         postAction('move_shared', { objectId: obj.id, x: nx, y: ny });
       };
       el.onkeydown = (e) => {
+        if (e.target !== el || !['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight'].includes(e.key)) return;
+        e.preventDefault();
         const step = 16;
         if (e.key === 'ArrowRight') postAction('move_shared', { objectId: obj.id, x: obj.x + step, y: obj.y });
         if (e.key === 'ArrowLeft') postAction('move_shared', { objectId: obj.id, x: obj.x - step, y: obj.y });
@@ -598,9 +630,17 @@ function renderRoom() {
       };
     }
 
+    focusKeys.set(el, obj.id);
+    focusKeys.set(viewBtn, obj.id + ':view');
     board.appendChild(el);
   }
   fitBoardScale();
+  restore();
+
+  // Keep room identifiers, revisions and card details out of the live region.
+  const phase = $('roomPhase');
+  const text = snap.state === 'paused' ? I18N[state.locale].phasePaused : I18N[state.locale].phaseActive;
+  if (phase.textContent !== text) phase.textContent = text;
 }
 
 window.addEventListener('resize', fitBoardScale);
