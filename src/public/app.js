@@ -123,6 +123,7 @@ const state = {
   roomId: null,
   catalog: null,
   snapshot: null,
+  summaryEditRevision: null,
   selectedCardId: null,
   userDeckOverride: null,
   initializedRoomDeck: null,
@@ -384,6 +385,7 @@ function clearLocalSessionView(noticeText) {
     state.pollTimer = null;
   }
   state.snapshot = null;
+  state.summaryEditRevision = null;
   state.roomId = null;
   state.role = null;
   state.userDeckOverride = null;
@@ -496,6 +498,7 @@ function renderRoom() {
 
   if (state.initializedRoomDeck !== snap.roomId) {
     state.initializedRoomDeck = snap.roomId;
+    state.summaryEditRevision = null;
     state.userDeckOverride = null;
   }
   const activeDeckId = state.userDeckOverride || snap.deckId;
@@ -526,9 +529,14 @@ function renderRoom() {
   }
 
   $('activePrompt').textContent = snap.prompt;
-  if (document.activeElement !== $('summaryArea')) {
-    $('summaryArea').value = snap.sharedSummary || '';
+  // A language switch redraws the same revision. Keep a host edit until
+  // a newer snapshot confirms this exact text, including an empty draft.
+  const summary = $('summaryArea');
+  const saved = snap.sharedSummary || '';
+  if (state.summaryEditRevision !== null && snap.sharedRevision > state.summaryEditRevision && summary.value === saved) {
+    state.summaryEditRevision = null;
   }
+  if ((!isHost || state.summaryEditRevision === null) && summary.value !== saved) summary.value = saved;
 
   renderPrivateList();
 
@@ -697,6 +705,9 @@ $('placeOpenBtn').onclick = () => postAction('place_open_card', {
 $('drawClosedBtn').onclick = () => postAction('draw_private', { deckId: $('openDeckSelect').value, position: $('openZoneSelect').value });
 $('undoBtn').onclick = () => postAction('undo');
 $('redoBtn').onclick = () => postAction('redo');
+$('summaryArea').oninput = () => {
+  if (state.role === 'host') state.summaryEditRevision = state.snapshot.sharedRevision;
+};
 $('saveSummaryBtn').onclick = () => postAction('set_summary', { summary: $('summaryArea').value });
 $('approveBtn').onclick = () => fetch(`/api/rooms/${state.roomId}/join/decide?role=host`, {
   method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ approve: true })
