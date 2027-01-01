@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Open Practice Cards — v0.1.9-alpha</title>
+  <link rel="stylesheet" href="/assets/styles.css" />
+  <style>
+    #lightboxModal[hidden] { display: none !important; }
+    #lightboxModal {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 20, 25, 0.82);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      z-index: 999;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <strong id="appTitle">Open Practice Cards</strong>
+      <span class="badge">v0.1.9-alpha · 127.0.0.1</span>
+    </div>
+    <div class="topbar-actions">
+      <button type="button" id="langBtn" class="btn btn-ghost">EN</button>
+      <button type="button" id="leaveBtn" class="btn btn-ghost" hidden>Leave</button>
+      <button type="button" id="pauseBtn" class="btn btn-ghost" hidden>Pause</button>
+      <button type="button" id="endBtn" class="btn btn-danger" hidden>End</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="lobbyPanel" class="card-panel">
+      <h1 id="lobbyTitle">Локальная сессия МАК</h1>
+      <p id="disclaimerText" class="muted">
+        Инструмент для ассоциативного обсуждения. Не является диагностикой, терапией или предсказанием.
+      </p>
+      <p id="lobbyNotice" class="status-msg" role="status" aria-live="polite"></p>
+      <div class="grid-2">
+        <div class="box">
+          <h2 id="hostStartTitle">Ведущий: создать комнату</h2>
+          <label class="field">
+            <span id="techniqueLabel">Техника</span>
+            <select id="techniqueSelect"></select>
+          </label>
+          <label class="field">
+            <span id="deckLabel">Колода изображений</span>
+            <select id="deckSelect"></select>
+          </label>
+          <label class="field">
+            <span id="promptLabel">Открытый вопрос</span>
+            <input id="promptInput" type="text" maxlength="300" />
+          </label>
+          <button type="button" id="createRoomBtn" class="btn btn-primary">Создать комнату</button>
+        </div>
+
+        <div class="box">
+          <h2 id="guestJoinTitle">Клиент: вход по приглашению</h2>
+          <label class="field">
+            <span id="inviteInputLabel">Приглашение (roomId#token)</span>
+            <input id="inviteInput" type="text" placeholder="uuid#token" />
+          </label>
+          <label class="field">
+            <span id="aliasLabel">Псевдоним (необязательно)</span>
+            <input id="aliasInput" type="text" maxlength="32" placeholder="Guest" />
+          </label>
+          <label class="checkbox-row">
+            <input id="consentCheckbox" type="checkbox" />
+            <span id="consentLabel">Добровольно соглашаюсь на участие, знаю о праве отказаться и уйти.</span>
+          </label>
+          <button type="button" id="joinRoomBtn" class="btn btn-primary">Войти</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="roomPanel" hidden>
+      <div class="room-meta">
+        <span id="roomStateText"></span>
+        <span id="clientStatusText"></span>
+        <span id="privateNoticeText" class="muted"></span>
+        <span id="inviteBox" hidden>
+          <code id="inviteValue"></code>
+          <button type="button" id="copyInviteBtn" class="btn btn-ghost">Копировать</button>
+          <button type="button" id="rotateInviteBtn" class="btn btn-ghost">Новый код</button>
+        </span>
+        <span id="pendingBox" hidden>
+          <strong id="pendingAlias"></strong>
+          <button type="button" id="approveBtn" class="btn btn-primary">Подтвердить</button>
+          <button type="button" id="rejectBtn" class="btn btn-ghost">Отклонить</button>
+        </span>
+      </div>
+
+      <p id="roomFeedback" class="status-msg" role="status" aria-live="polite"></p>
+
+      <div class="workspace">
+        <aside class="sidebar">
+          <h2 id="promptHeading">Вопрос</h2>
+          <p id="activePrompt" class="prompt-box"></p>
+
+          <h3 id="openPickHeading">Открытый выбор</h3>
+          <div class="open-pick-controls">
+            <select id="openDeckSelect" aria-label="Open deck"></select>
+            <div id="openCardGallery" class="open-gallery" role="listbox" aria-label="Cards"></div>
+            <select id="openZoneSelect" aria-label="Target zone"></select>
+            <div class="actions-row">
+              <button type="button" id="viewSelectedOpenBtn" class="btn btn-ghost">Увеличить</button>
+              <button type="button" id="placeOpenBtn" class="btn btn-primary">Разместить</button>
+            </div>
+          </div>
+
+          <h3 id="privateActionsHeading">Личный пул</h3>
+          <div class="actions-row">
+            <button type="button" id="drawClosedBtn" class="btn btn-ghost">Выбрать вслепую</button>
+            <button type="button" id="undoBtn" class="btn btn-ghost">Undo</button>
+            <button type="button" id="redoBtn" class="btn btn-ghost">Redo</button>
+          </div>
+
+          <h3 id="privateHeading">Личный слой (только мне)</h3>
+          <div id="privateList" class="private-list"></div>
+        </aside>
+
+        <section class="board-wrap">
+          <div id="zonesBar" class="zones-bar"></div>
+          <div class="board-frame">
+            <div id="board" class="board" tabindex="0" aria-label="Shared board"></div>
+          </div>
+        </section>
+
+        <aside class="notes-panel">
+          <h2 id="summaryHeading">Общий итог</h2>
+          <textarea id="summaryArea" rows="5"></textarea>
+          <button type="button" id="saveSummaryBtn" class="btn btn-ghost" hidden>Сохранить итог</button>
+
+          <h2 id="localNotesHeading">Мои заметки (только в памяти вкладки)</h2>
+          <textarea id="localNotesArea" rows="5"></textarea>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <div id="lightboxModal" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption" hidden>
+    <div style="background:#fbf8f3;color:#1f2428;padding:16px;border-radius:10px;max-width:90vw;max-height:90vh;display:flex;flex-direction:column;gap:12px;">
+      <div id="lightboxMedia" style="display:flex;align-items:center;justify-content:center;max-height:72vh;overflow:auto;"></div>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;">
+        <span id="lightboxCaption"></span>
+        <button type="button" id="lightboxCloseBtn" class="btn btn-primary">Закрыть</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/assets/app.js"></script>
+</body>
+</html>

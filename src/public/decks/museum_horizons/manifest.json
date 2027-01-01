@@ -1,0 +1,987 @@
+{
+  "schemaVersion": "0.1.9-local-deck",
+  "deckId": "museum_horizons",
+  "title": {
+    "ru": "Музейные горизонты (CC0)",
+    "en": "Museum Horizons (CC0)"
+  },
+  "type": "image",
+  "license": "CC0-1.0",
+  "sourcePolicy": "Curated Met Open Access objects with isPublicDomain=true verified at fetch time",
+  "allowDigitalDisplay": true,
+  "count": 36,
+  "cards": [
+    {
+      "id": "mh-435772",
+      "objectID": 435772,
+      "number": 1,
+      "type": "image",
+      "category": "relations",
+      "src": "/assets/decks/museum_horizons/mh-435772.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 99317,
+      "sha256": "e3384fc3d117c76bdd2fd27eb3e809f8ed2e5b41afb0ebffa28a333353beeeca",
+      "alt": {
+        "ru": "Sentimental Conversation — Quirijn van Brekelenkam",
+        "en": "Sentimental Conversation — Quirijn van Brekelenkam"
+      },
+      "captionLabel": {
+        "ru": "Карта №01",
+        "en": "Card #01"
+      },
+      "title": "Sentimental Conversation",
+      "creditLine": "The Friedsam Collection, Bequest of Michael Friedsam, 1931",
+      "source": "The Metropolitan Museum of Art Open Access",
+      "sourceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/435772",
+      "imageUrl": "https://images2.metmuseum.org/CRDImages/ep/web-large/DP145925.jpg",
+      "author": "Quirijn van Brekelenkam",
+      "license": "CC0-1.0",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/435772"
+    },
+    {
+      "id": "mh-438779",
+      "objectID": 438779,
+      "number": 2,
+      "type": "image",
+      "category": "relations",
+      "src": "/assets/decks/museum_horizons/mh-438779.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 104551,
+      "sha256": "039118d3b5adbab2ce546c4752183e6569f604505f2d20a6244ebf953f66d794",
+      "alt": {
+        "ru": "A Peasant Family — Antoine Le Nain",
+        "en": "A Peasant Family — Antoine Le Nain"
+      },
+      "captionLabel": {
+        "ru": "Карта №02",
+        "en": "Card #02"
+      },
+      "title": "A Peasant Family",
+      "creditLine": "Gift of Michel David-Weill, 2023",
+      "source": "The Metropolitan Museum of Art Open Access",
+      "sourceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/438779",
+      "imageUrl": "https://images2.metmuseum.org/CRDImages/ep/web-large/DP131218.jpg",
+      "author": "Antoine Le Nain",
+      "license": "CC0-1.0",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/438779"
+    },
+    {
+      "id": "mh-437939",
+      "objectID": 437939,
+      "number": 3,
+      "type": "image",
+      "category": "relations",
+      "src": "/assets/decks/museum_horizons/mh-437939.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 178307,
+      "sha256": "b05eed4dda718d9f1230e48d6d2faa1a5b64253f43dd6e9e7a15dc5e472ac82c",
+      "alt": {
+        "ru": "The Highland Family — Sir David Wilkie",
+        "en": "The Highland Family — Sir David Wilkie"
+      },
+      "captionLabel": {
+        "ru": "Карта №03",
+        "en": "Card #03"
+      },
+      "title": "The Highland Family",
+      "creditLine": "Bequest of Maria DeWitt Jesup, from the collection of her husband, Morris K. Jesup, 1914",
+      "source": "The Metropolitan Museum of Art Open Access",
+      "sourceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/437939",
+      "imageUrl": "https://images2.metmuseum.org/CRDImages/ep/web-large/DP169629.jpg",
+      "author": "Sir David Wilkie",
+      "license": "CC0-1.0",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/437939"
+    },
+    {
+      "id": "mh-435716",
+      "objectID": 435716,
+      "number": 4,
+      "type": "image",
+      "category": "relations",
+      "src": "/assets/decks/museum_horizons/mh-435716.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 60701,
+      "sha256": "a5925269f7012d7fb7a2affca371fcb5e141473a8a07fac17baf1e9ec92a64c2",
+      "alt": {
+        "ru": "The Van Moerkerken Family — Gerard ter Borch the Younger",
+        "en": "The Van Moerkerken Family — Gerard ter Borch the Younger"
+      },
+      "captionLabel": {
+        "ru": "Карта №04",
+        "en": "Card #04"
+      },
+      "title": "The Van Moerkerken Family",
+      "creditLine": "The Jack and Belle Linsky Collection, 1982",
+      "source": "The Metropolitan Museum of Art Open Access",
+      "sourceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/435716",
+      "imageUrl": "https://images2.metmuseum.org/CRDImages/ep/web-large/DP146463.jpg",
+      "author": "Gerard ter Borch the Younger",
+      "license": "CC0-1.0",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/435716"
+    },
+    {
+      "id": "mh-436653",
+      "objectID": 436653,
+      "number": 5,
+      "type": "image",
+      "category": "path",
+      "src": "/assets/decks/museum_horizons/mh-436653.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 79295,
+      "sha256": "1fcd4fc677cf4f430d7ba24270973a23e281f6fc512785eceb88045f60272e1f",
+      "alt": {
+        "ru": "Woodland Road — Meyndert Hobbema",
+        "en": "Woodland Road — Meyndert Hobbema"
+      },
+      "captionLabel": {
+        "ru": "Карта №05",
+        "en": "Card #05"
+      },
+      "title": "Woodland Road",
+      "creditLine": "Bequest of Mary Stillman Harkness, 1950",
+      "source": "The Metropolitan Museum of Art Open Access",
+      "sourceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436653",
+      "imageUrl": "https://images2.metmuseum.org/CRDImages/ep/web-large/DP252576.jpg",
+      "author": "Meyndert Hobbema",
+      "license": "CC0-1.0",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/436653"
+    },
+    {
+      "id": "mh-437436",
+      "objectID": 437436,
+      "number": 6,
+      "type": "image",
+      "category": "path",
+      "src": "/assets/decks/museum_horizons/mh-437436.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 295939,
+      "sha256": "51c0331d45e667671600953d03e91a0d0cd676423eb58802563c927cb43929a0",
+      "alt": {
+        "ru": "A Road in Louveciennes — Auguste Renoir",
+        "en": "A Road in Louveciennes — Auguste Renoir"
+      },
+      "captionLabel": {
+        "ru": "Карта №06",
+        "en": "Card #06"
+      },
+      "title": "A Road in Louveciennes",
+      "creditLine": "The Lesley and Emma Sheafer Collection, Bequest of Emma A. Sheafer, 1973",
+      "source": "The Metropolitan Museum of Art Open Access",
+      "sourceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/437436",
+      "imageUrl": "https://images2.metmuseum.org/CRDImages/ep/web-large/DP265242.jpg",
+      "author": "Auguste Renoir",
+      "license": "CC0-1.0",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/437436"
+    },
+    {
+      "id": "mh-437685",
+      "objectID": 437685,
+      "number": 7,
+      "type": "image",
+      "category": "path",
+      "src": "/assets/decks/museum_horizons/mh-437685.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 188019,
+      "sha256": "7f00c535055ce562fe1e25e3f91d5da26d31978c88ff21149b9ba4e6043ef586",
+      "alt": {
+        "ru": "The Road from Versailles to Louveciennes — Alfred Sisley",
+        "en": "The Road from Versailles to Louveciennes — Alfred Sisley"
+      },
+      "captionLabel": {
+        "ru": "Карта №07",
+        "en": "Card #07"
+      },
+      "title": "The Road from Versailles to Louveciennes",
+      "creditLine": "Gift of Mr. and Mrs. Richard Rodgers, 1964",
+      "source": "The Metropolitan Museum of Art Open Access",
+      "sourceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/437685",
+      "imageUrl": "https://images2.metmuseum.org/CRDImages/ep/web-large/DP-22989-001.jpg",
+      "author": "Alfred Sisley",
+      "license": "CC0-1.0",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/437685"
+    },
+    {
+      "id": "mh-437847",
+      "objectID": 437847,
+      "number": 8,
+      "type": "image",
+      "category": "path",
+      "src": "/assets/decks/museum_horizons/mh-437847.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 144970,
+      "sha256": "712f66c50a946a49591c762e69fc6ba77dfaf2bbde01c6ec0cda3ce2c271a82a",
+      "alt": {
+        "ru": "Road in the Woods — Constant Troyon",
+        "en": "Road in the Woods — Constant Troyon"
+      },
+      "captionLabel": {
+        "ru": "Карта №08",
+        "en": "Card #08"
+      },
+      "title": "Road in the Woods",
+      "creditLine": "Bequest of Collis P. Huntington, 1900",
+      "source": "The Metropolitan Museum of Art Open Access",
+      "sourceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/437847",
+      "imageUrl": "https://images2.metmuseum.org/CRDImages/ep/web-large/DP368944.jpg",
+      "author": "Constant Troyon",
+      "license": "CC0-1.0",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/437847"
+    },
+    {
+      "id": "mh-437474",
+      "objectID": 437474,
+      "number": 9,
+      "type": "image",
+      "category": "crossing",
+      "src": "/assets/decks/museum_horizons/mh-437474.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 198399,
+      "sha256": "4c200c6306f9572d4e5b4b4710d3f045f83921817d2e7ad260f069b5e002941e",
+      "alt": {
+        "ru": "Bridge over a Cascade — Hubert Robert",
+        "en": "Bridge over a Cascade — Hubert Robert"
+      },
+      "captionLabel": {
+        "ru": "Карта №09",
+        "en": "Card #09"
+      },
+      "title": "Bridge over a Cascade",
+      "creditLine": "Gift of J. Pierpont Morgan, 1906",
+      "source": "The Metropolitan Museum of Art Open Access",
+      "sourceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/437474",
+      "imageUrl": "https://images2.metmuseum.org/CRDImages/ep/web-large/DP230526.jpg",
+      "author": "Hubert Robert",
+      "license": "CC0-1.0",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/437474"
+    },
+    {
+      "id": "mh-437680",
+      "objectID": 437680,
+      "number": 10,
+      "type": "image",
+      "category": "crossing",
+      "src": "/assets/decks/museum_horizons/mh-437680.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 174907,
+      "sha256": "f33cb302fabc7aa095f836b3f8d0f833e916fa720937454753d5b2627bc8149e",
+      "alt": {
+        "ru": "The Bridge at Villeneuve-la-Garenne — Alfred Sisley",
+        "en": "The Bridge at Villeneuve-la-Garenne — Alfred Sisley"
+      },
+      "captionLabel": {
+        "ru": "Карта №10",
+        "en": "Card #10"
+      },
+      "title": "The Bridge at Villeneuve-la-Garenne",
+      "creditLine": "Gift of Mr. and Mrs. Henry Ittleson Jr., 1964",
+      "source": "The Metropolitan Museum of Art Open Access",
+      "sourceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/437680",
+      "imageUrl": "https://images2.metmuseum.org/CRDImages/ep/web-large/DP-14936-041.jpg",
+      "author": "Alfred Sisley",
+      "license": "CC0-1.0",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/437680"
+    },
+    {
+      "id": "mh-437935",
+      "objectID": 437935,
+      "number": 11,
+      "type": "image",
+      "category": "crossing",
+      "src": "/assets/decks/museum_horizons/mh-437935.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 93340,
+      "sha256": "f2c864d1b4a614e665d0bb520dd4c4b74486ea6cec770f48ced837f03e3876c3",
+      "alt": {
+        "ru": "An Old Bridge at Hendon, Middlesex — Frederick Waters Watts",
+        "en": "An Old Bridge at Hendon, Middlesex — Frederick Waters Watts"
+      },
+      "captionLabel": {
+        "ru": "Карта №11",
+        "en": "Card #11"
+      },
+      "title": "An Old Bridge at Hendon, Middlesex",
+      "creditLine": "Gift of George A. Hearn, 1897",
+      "source": "The Metropolitan Museum of Art Open Access",
+      "sourceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/437935",
+      "imageUrl": "https://images2.metmuseum.org/CRDImages/ep/web-large/DP169650.jpg",
+      "author": "Frederick Waters Watts",
+      "license": "CC0-1.0",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/437935"
+    },
+    {
+      "id": "mh-437643",
+      "objectID": 437643,
+      "number": 12,
+      "type": "image",
+      "category": "crossing",
+      "src": "/assets/decks/museum_horizons/mh-437643.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 43039,
+      "sha256": "beecd2c54acf0cb2cadad9cbc39d6817a5586dfd04efc73ccaada7369d32f028",
+      "alt": {
+        "ru": "The Building of Westminster Bridge — Samuel Scott",
+        "en": "The Building of Westminster Bridge — Samuel Scott"
+      },
+      "captionLabel": {
+        "ru": "Карта №12",
+        "en": "Card #12"
+      },
+      "title": "The Building of Westminster Bridge",
+      "creditLine": "Purchase, Charles B. Curtis Fund and Joseph Pulitzer Bequest, 1944",
+      "source": "The Metropolitan Museum of Art Open Access",
+      "sourceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/437643",
+      "imageUrl": "https://images2.metmuseum.org/CRDImages/ep/web-large/DP169565.jpg",
+      "author": "Samuel Scott",
+      "license": "CC0-1.0",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/437643"
+    },
+    {
+      "id": "mh-436321",
+      "objectID": 436321,
+      "number": 13,
+      "type": "image",
+      "category": "interior",
+      "src": "/assets/decks/museum_horizons/mh-436321.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 163778,
+      "sha256": "adf7fa47a072c6d21aa83ae580073771fa7fc1e976ce13811d67eb19415e1c7c",
+      "alt": {
+        "ru": "Roman Interior — Jean Honoré Fragonard",
+        "en": "Roman Interior — Jean Honoré Fragonard"
+      },
+      "captionLabel": {
+        "ru": "Карта №13",
+        "en": "Card #13"
+      },
+      "title": "Roman Interior",
+      "creditLine": "Harris Brisbane Dick Fund, 1946",
+      "source": "The Metropolitan Museum of Art Open Access",
+      "sourceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436321",
+      "imageUrl": "https://images2.metmuseum.org/CRDImages/ep/web-large/DP-1010-001.jpg",
+      "author": "Jean Honoré Fragonard",
+      "license": "CC0-1.0",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/436321"
+    },
+    {
+      "id": "mh-437591",
+      "objectID": 437591,
+      "number": 14,
+      "type": "image",
+      "category": "interior",
+      "src": "/assets/decks/museum_horizons/mh-437591.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 125321,
+      "sha256": "d6193a1f2e6058053edf5ef5d8f8fc4fab0a1a9fcf506afd1ba9b1a6df9a757e",
+      "alt": {
+        "ru": "Rustic Interior — David Ryckaert III",
+        "en": "Rustic Interior — David Ryckaert III"
+      },
+      "captionLabel": {
+        "ru": "Карта №14",
+        "en": "Card #14"
+      },
+      "title": "Rustic Interior",
+      "creditLine": "Purchase, 1871",
+      "source": "The Metropolitan Museum of Art Open Access",
+      "sourceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/437591",
+      "imageUrl": "https://images2.metmuseum.org/CRDImages/ep/web-large/DP-22531-001.jpg",
+      "author": "David Ryckaert III",
+      "license": "CC0-1.0",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/437591"
+    },
+    {
+      "id": "mh-436806",
+      "objectID": 436806,
+      "number": 15,
+      "type": "image",
+      "category": "interior",
+      "src": "/assets/decks/museum_horizons/mh-436806.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 49430,
+      "sha256": "20d91ba076a8f6879af92c00bc235771cbb035b80fa660ee7e3beddd67519ce7",
+      "alt": {
+        "ru": "Interior of a Kitchen — Willem Kalf",
+        "en": "Interior of a Kitchen — Willem Kalf"
+      },
+      "captionLabel": {
+        "ru": "Карта №15",
+        "en": "Card #15"
+      },
+      "title": "Interior of a Kitchen",
+      "creditLine": "Purchase, 1871",
+      "source": "The Metropolitan Museum of Art Open Access",
+      "sourceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436806",
+      "imageUrl": "https://images2.metmuseum.org/CRDImages/ep/web-large/DP143189.jpg",
+      "author": "Willem Kalf",
+      "license": "CC0-1.0",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/436806"
+    },
+    {
+      "id": "mh-436675",
+      "objectID": 436675,
+      "number": 16,
+      "type": "image",
+      "category": "interior",
+      "src": "/assets/decks/museum_horizons/mh-436675.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 94977,
+      "sha256": "c9ff4e82bd024eb08e61b09245565b27bb7143c648921815cbcd5aed404b341b",
+      "alt": {
+        "ru": "Interior with a Young Couple — Pieter de Hooch",
+        "en": "Interior with a Young Couple — Pieter de Hooch"
+      },
+      "captionLabel": {
+        "ru": "Карта №16",
+        "en": "Card #16"
+      },
+      "title": "Interior with a Young Couple",
+      "creditLine": "Bequest of Benjamin Altman, 1913",
+      "source": "The Metropolitan Museum of Art Open Access",
+      "sourceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436675",
+      "imageUrl": "https://images2.metmuseum.org/CRDImages/ep/web-large/DP145906.jpg",
+      "author": "Pieter de Hooch",
+      "license": "CC0-1.0",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/436675"
+    },
+    {
+      "id": "mh-438849",
+      "objectID": 438849,
+      "number": 17,
+      "type": "image",
+      "category": "nature",
+      "src": "/assets/decks/museum_horizons/mh-438849.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 71075,
+      "sha256": "f373f7271851fa0d6972903d7885ef9b24e7c0b0f4e70a973b1309581c3a15a4",
+      "alt": {
+        "ru": "Landscape — Carl Rottmann",
+        "en": "Landscape — Carl Rottmann"
+      },
+      "captionLabel": {
+        "ru": "Карта №17",
+        "en": "Card #17"
+      },
+      "title": "Landscape",
+      "creditLine": "Purchase, Gift of Joanne Toor Cummings, by exchange, 2006",
+      "source": "The Metropolitan Museum of Art Open Access",
+      "sourceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/438849",
+      "imageUrl": "https://images2.metmuseum.org/CRDImages/ep/web-large/DP136056.jpg",
+      "author": "Carl Rottmann",
+      "license": "CC0-1.0",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/438849"
+    },
+    {
+      "id": "mh-435684",
+      "objectID": 435684,
+      "number": 18,
+      "type": "image",
+      "category": "nature",
+      "src": "/assets/decks/museum_horizons/mh-435684.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 142660,
+      "sha256": "194b6c42153d16ab095634794e30ae25e7ae4a90b4034c7fe8dc39cea12e04a6",
+      "alt": {
+        "ru": "Roman Landscape — Arnold Böcklin",
+        "en": "Roman Landscape — Arnold Böcklin"
+      },
+      "captionLabel": {
+        "ru": "Карта №18",
+        "en": "Card #18"
+      },
+      "title": "Roman Landscape",
+      "creditLine": "Gift of Fearon Galleries Inc., 1926",
+      "source": "The Metropolitan Museum of Art Open Access",
+      "sourceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/435684",
+      "imageUrl": "https://images2.metmuseum.org/CRDImages/ep/web-large/DP-23285-001.jpg",
+      "author": "Arnold Böcklin",
+      "license": "CC0-1.0",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/435684"
+    },
+    {
+      "id": "mh-436229",
+      "objectID": 436229,
+      "number": 19,
+      "type": "image",
+      "category": "nature",
+      "src": "/assets/decks/museum_horizons/mh-436229.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 53410,
+      "sha256": "f84a2920fd3fed2104f58f9a227d03d33feb2e100942b30b1982fd874d6dd969",
+      "alt": {
+        "ru": "Imaginary Landscape — Gaspard Dughet",
+        "en": "Imaginary Landscape — Gaspard Dughet"
+      },
+      "captionLabel": {
+        "ru": "Карта №19",
+        "en": "Card #19"
+      },
+      "title": "Imaginary Landscape",
+      "creditLine": "Rogers Fund, 1908",
+      "source": "The Metropolitan Museum of Art Open Access",
+      "sourceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436229",
+      "imageUrl": "https://images2.metmuseum.org/CRDImages/ep/web-large/DP225500.jpg",
+      "author": "Gaspard Dughet",
+      "license": "CC0-1.0",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/436229"
+    },
+    {
+      "id": "mh-436451",
+      "objectID": 436451,
+      "number": 20,
+      "type": "image",
+      "category": "nature",
+      "src": "/assets/decks/museum_horizons/mh-436451.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 208000,
+      "sha256": "d08e2e78bd52370416d3ed7024920488007e015822cf1e36daf7e5ae0ce55e76",
+      "alt": {
+        "ru": "Tahitian Landscape — Paul Gauguin",
+        "en": "Tahitian Landscape — Paul Gauguin"
+      },
+      "captionLabel": {
+        "ru": "Карта №20",
+        "en": "Card #20"
+      },
+      "title": "Tahitian Landscape",
+      "creditLine": "Anonymous Gift, 1939",
+      "source": "The Metropolitan Museum of Art Open Access",
+      "sourceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436451",
+      "imageUrl": "https://images2.metmuseum.org/CRDImages/ep/web-large/DP-14936-043.jpg",
+      "author": "Paul Gauguin",
+      "license": "CC0-1.0",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/436451"
+    },
+    {
+      "id": "mh-436177",
+      "objectID": 436177,
+      "number": 21,
+      "type": "image",
+      "category": "garden",
+      "src": "/assets/decks/museum_horizons/mh-436177.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 168557,
+      "sha256": "cb7ac7ff7ebdb63698218290504b7a7a16673e914940a58687c8958c731c1a3d",
+      "alt": {
+        "ru": "George Sand's Garden at Nohant — Eugène Delacroix",
+        "en": "George Sand's Garden at Nohant — Eugène Delacroix"
+      },
+      "captionLabel": {
+        "ru": "Карта №21",
+        "en": "Card #21"
+      },
+      "title": "George Sand's Garden at Nohant",
+      "creditLine": "Purchase, Dikran G. Kelekian Gift, 1922",
+      "source": "The Metropolitan Museum of Art Open Access",
+      "sourceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436177",
+      "imageUrl": "https://images2.metmuseum.org/CRDImages/ep/web-large/DP-14092-001.jpg",
+      "author": "Eugène Delacroix",
+      "license": "CC0-1.0",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/436177"
+    },
+    {
+      "id": "mh-437301",
+      "objectID": 437301,
+      "number": 22,
+      "type": "image",
+      "category": "garden",
+      "src": "/assets/decks/museum_horizons/mh-437301.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 110372,
+      "sha256": "d1b3ef7b86b0192a612cbdecda339c551f32e5448e9c72618373a17516720397",
+      "alt": {
+        "ru": "The Public Garden at Pontoise — Camille Pissarro",
+        "en": "The Public Garden at Pontoise — Camille Pissarro"
+      },
+      "captionLabel": {
+        "ru": "Карта №22",
+        "en": "Card #22"
+      },
+      "title": "The Public Garden at Pontoise",
+      "creditLine": "Gift of Mr. and Mrs. Arthur Murray, 1964",
+      "source": "The Metropolitan Museum of Art Open Access",
+      "sourceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/437301",
+      "imageUrl": "https://images2.metmuseum.org/CRDImages/ep/web-large/DT1868.jpg",
+      "author": "Camille Pissarro",
+      "license": "CC0-1.0",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/437301"
+    },
+    {
+      "id": "mh-437462",
+      "objectID": 437462,
+      "number": 23,
+      "type": "image",
+      "category": "garden",
+      "src": "/assets/decks/museum_horizons/mh-437462.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 226393,
+      "sha256": "267e97197e6aee7535766d86c1dd3987541f860444371702e226edd088f39ee3",
+      "alt": {
+        "ru": "A Spanish Garden — Martín Rico y Ortega",
+        "en": "A Spanish Garden — Martín Rico y Ortega"
+      },
+      "captionLabel": {
+        "ru": "Карта №23",
+        "en": "Card #23"
+      },
+      "title": "A Spanish Garden",
+      "creditLine": "Bequest of Stephen Whitney Phoenix, 1881",
+      "source": "The Metropolitan Museum of Art Open Access",
+      "sourceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/437462",
+      "imageUrl": "https://images2.metmuseum.org/CRDImages/ep/web-large/DP267027.jpg",
+      "author": "Martín Rico y Ortega",
+      "license": "CC0-1.0",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/437462"
+    },
+    {
+      "id": "mh-438010",
+      "objectID": 438010,
+      "number": 24,
+      "type": "image",
+      "category": "garden",
+      "src": "/assets/decks/museum_horizons/mh-438010.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 180515,
+      "sha256": "c87042867cdeb606f0af23187bc47ac12c8169f972e39e142f9b779c317d142a",
+      "alt": {
+        "ru": "Nini in the Garden (Nini Lopez) — Auguste Renoir",
+        "en": "Nini in the Garden (Nini Lopez) — Auguste Renoir"
+      },
+      "captionLabel": {
+        "ru": "Карта №24",
+        "en": "Card #24"
+      },
+      "title": "Nini in the Garden (Nini Lopez)",
+      "creditLine": "The Walter H. and Leonore Annenberg Collection, Gift of Walter H. and Leonore Annenberg, 2002, Bequest of Walter H. Annenberg, 2002",
+      "source": "The Metropolitan Museum of Art Open Access",
+      "sourceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/438010",
+      "imageUrl": "https://images2.metmuseum.org/CRDImages/ep/web-large/DT1874.jpg",
+      "author": "Auguste Renoir",
+      "license": "CC0-1.0",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/438010"
+    },
+    {
+      "id": "mh-439343",
+      "objectID": 439343,
+      "number": 25,
+      "type": "image",
+      "category": "water",
+      "src": "/assets/decks/museum_horizons/mh-439343.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 102285,
+      "sha256": "2fd72f33450729483bb5f8ae96b8aec5111c31855183a36ec71d035a81a5bf64",
+      "alt": {
+        "ru": "Copenhagen Harbor by Moonlight — Johan Christian Dahl",
+        "en": "Copenhagen Harbor by Moonlight — Johan Christian Dahl"
+      },
+      "captionLabel": {
+        "ru": "Карта №25",
+        "en": "Card #25"
+      },
+      "title": "Copenhagen Harbor by Moonlight",
+      "creditLine": "Gift of Christen Sveaas, in celebration of the Museum's 150th Anniversary, 2019",
+      "source": "The Metropolitan Museum of Art Open Access",
+      "sourceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/439343",
+      "imageUrl": "https://images2.metmuseum.org/CRDImages/ep/web-large/DP-17567-001.jpg",
+      "author": "Johan Christian Dahl",
+      "license": "CC0-1.0",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/439343"
+    },
+    {
+      "id": "mh-435673",
+      "objectID": 435673,
+      "number": 26,
+      "type": "image",
+      "category": "water",
+      "src": "/assets/decks/museum_horizons/mh-435673.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 94944,
+      "sha256": "922957576f65058357ee9151147d0fa18646eea2b4144230ec069639ef9269ba",
+      "alt": {
+        "ru": "The Outer Harbor of Brest — Henri Joseph van Blarenberghe",
+        "en": "The Outer Harbor of Brest — Henri Joseph van Blarenberghe"
+      },
+      "captionLabel": {
+        "ru": "Карта №26",
+        "en": "Card #26"
+      },
+      "title": "The Outer Harbor of Brest",
+      "creditLine": "Gift of Mrs. Vincent Astor, 1978",
+      "source": "The Metropolitan Museum of Art Open Access",
+      "sourceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/435673",
+      "imageUrl": "https://images2.metmuseum.org/CRDImages/ep/web-large/DP316906.jpg",
+      "author": "Henri Joseph van Blarenberghe",
+      "license": "CC0-1.0",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/435673"
+    },
+    {
+      "id": "mh-437886",
+      "objectID": 437886,
+      "number": 27,
+      "type": "image",
+      "category": "water",
+      "src": "/assets/decks/museum_horizons/mh-437886.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 128757,
+      "sha256": "bbece0cb2a851b19af591d47e6e13600eba0932b46143c8c53eb19234f381129",
+      "alt": {
+        "ru": "Harbor Scene with a Grotto and Fishermen Hauling in Nets — Joseph Vernet",
+        "en": "Harbor Scene with a Grotto and Fishermen Hauling in Nets — Joseph Vernet"
+      },
+      "captionLabel": {
+        "ru": "Карта №27",
+        "en": "Card #27"
+      },
+      "title": "Harbor Scene with a Grotto and Fishermen Hauling in Nets",
+      "creditLine": "Bequest of Catherine D. Wentworth, 1948",
+      "source": "The Metropolitan Museum of Art Open Access",
+      "sourceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/437886",
+      "imageUrl": "https://images2.metmuseum.org/CRDImages/ep/web-large/DP312862.jpg",
+      "author": "Joseph Vernet",
+      "license": "CC0-1.0",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/437886"
+    },
+    {
+      "id": "mh-438100",
+      "objectID": 438100,
+      "number": 28,
+      "type": "image",
+      "category": "water",
+      "src": "/assets/decks/museum_horizons/mh-438100.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 64346,
+      "sha256": "ce5aee225fc401e456e768ef83072791661a4f0eabf643f175834c9c68b84953",
+      "alt": {
+        "ru": "The Grand Canal, Venice, Looking South toward the Rialto Bridge — Canaletto (Giovanni Antonio Canal)",
+        "en": "The Grand Canal, Venice, Looking South toward the Rialto Bridge — Canaletto (Giovanni Antonio Canal)"
+      },
+      "captionLabel": {
+        "ru": "Карта №28",
+        "en": "Card #28"
+      },
+      "title": "The Grand Canal, Venice, Looking South toward the Rialto Bridge",
+      "creditLine": "Bequest of Mrs. Charles Wrightsman, 2019",
+      "source": "The Metropolitan Museum of Art Open Access",
+      "sourceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/438100",
+      "imageUrl": "https://images2.metmuseum.org/CRDImages/ep/web-large/Wrightsman16.jpg",
+      "author": "Canaletto (Giovanni Antonio Canal)",
+      "license": "CC0-1.0",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/438100"
+    },
+    {
+      "id": "mh-437979",
+      "objectID": 437979,
+      "number": 29,
+      "type": "image",
+      "category": "uncertainty",
+      "src": "/assets/decks/museum_horizons/mh-437979.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 112703,
+      "sha256": "6077515a0bf04acb65d6387861e9d96a9b7b5c009b714f5d9a57e40baf2f4236",
+      "alt": {
+        "ru": "Ship by Moonlight — Ivan Konstantinovich Aivazovsky (Hovhannes Aivazian)",
+        "en": "Ship by Moonlight — Ivan Konstantinovich Aivazovsky (Hovhannes Aivazian)"
+      },
+      "captionLabel": {
+        "ru": "Карта №29",
+        "en": "Card #29"
+      },
+      "title": "Ship by Moonlight",
+      "creditLine": "Bequest of Mary Jane Dastich, in memory of her husband, General Frank Dastich, 1975",
+      "source": "The Metropolitan Museum of Art Open Access",
+      "sourceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/437979",
+      "imageUrl": "https://images2.metmuseum.org/CRDImages/ep/web-large/DP-23290-001.jpg",
+      "author": "Ivan Konstantinovich Aivazovsky (Hovhannes Aivazian)",
+      "license": "CC0-1.0",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/437979"
+    },
+    {
+      "id": "mh-441933",
+      "objectID": 441933,
+      "number": 30,
+      "type": "image",
+      "category": "uncertainty",
+      "src": "/assets/decks/museum_horizons/mh-441933.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 68487,
+      "sha256": "cbf17c149af30041e7ccba9bf4a1fdeac6e1f16178a6e2dcbf034f88db88ec66",
+      "alt": {
+        "ru": "Moonlight, Strandgade 30 — Vilhelm Hammershøi",
+        "en": "Moonlight, Strandgade 30 — Vilhelm Hammershøi"
+      },
+      "captionLabel": {
+        "ru": "Карта №30",
+        "en": "Card #30"
+      },
+      "title": "Moonlight, Strandgade 30",
+      "creditLine": "Purchase, European Paintings Funds, and Annette de la Renta Gift, 2012",
+      "source": "The Metropolitan Museum of Art Open Access",
+      "sourceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/441933",
+      "imageUrl": "https://images2.metmuseum.org/CRDImages/ep/web-large/DP273105.jpg",
+      "author": "Vilhelm Hammershøi",
+      "license": "CC0-1.0",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/441933"
+    },
+    {
+      "id": "mh-788905",
+      "objectID": 788905,
+      "number": 31,
+      "type": "image",
+      "category": "uncertainty",
+      "src": "/assets/decks/museum_horizons/mh-788905.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 192463,
+      "sha256": "71003a447cd711dfb464e7891f8d1aa608d7bdf4785d9a09f00a6a55ba232fe8",
+      "alt": {
+        "ru": "Schloss Milkel in Moonlight — Carl Gustav Carus",
+        "en": "Schloss Milkel in Moonlight — Carl Gustav Carus"
+      },
+      "captionLabel": {
+        "ru": "Карта №31",
+        "en": "Card #31"
+      },
+      "title": "Schloss Milkel in Moonlight",
+      "creditLine": "Purchase, Fern and George Wachter Gift, 2018",
+      "source": "The Metropolitan Museum of Art Open Access",
+      "sourceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/788905",
+      "imageUrl": "https://images2.metmuseum.org/CRDImages/ep/web-large/DP-16387-001.jpg",
+      "author": "Carl Gustav Carus",
+      "license": "CC0-1.0",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/788905"
+    },
+    {
+      "id": "mh-436535",
+      "objectID": 436535,
+      "number": 32,
+      "type": "image",
+      "category": "uncertainty",
+      "src": "/assets/decks/museum_horizons/mh-436535.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 272007,
+      "sha256": "e29bf264fef23c3529c0da15355507e21acf0085b3d2a94a765f56d44b3d5979",
+      "alt": {
+        "ru": "Wheat Field with Cypresses — Vincent van Gogh",
+        "en": "Wheat Field with Cypresses — Vincent van Gogh"
+      },
+      "captionLabel": {
+        "ru": "Карта №32",
+        "en": "Card #32"
+      },
+      "title": "Wheat Field with Cypresses",
+      "creditLine": "Purchase, The Annenberg Foundation Gift, 1993",
+      "source": "The Metropolitan Museum of Art Open Access",
+      "sourceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436535",
+      "imageUrl": "https://images2.metmuseum.org/CRDImages/ep/web-large/DP-42549-001.jpg",
+      "author": "Vincent van Gogh",
+      "license": "CC0-1.0",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/436535"
+    },
+    {
+      "id": "mh-437280",
+      "objectID": 437280,
+      "number": 33,
+      "type": "image",
+      "category": "fallback",
+      "src": "/assets/decks/museum_horizons/mh-437280.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 70644,
+      "sha256": "cf31b9a1fb44109ae2fd713e381fb962351deaf84465cd9bca436e4766389107",
+      "alt": {
+        "ru": "The Strong Family — Charles Philips",
+        "en": "The Strong Family — Charles Philips"
+      },
+      "captionLabel": {
+        "ru": "Карта №33",
+        "en": "Card #33"
+      },
+      "title": "The Strong Family",
+      "creditLine": "Gift of Robert Lehman, 1944",
+      "source": "The Metropolitan Museum of Art Open Access",
+      "sourceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/437280",
+      "imageUrl": "https://images2.metmuseum.org/CRDImages/ep/web-large/DP164826.jpg",
+      "author": "Charles Philips",
+      "license": "CC0-1.0",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/437280"
+    },
+    {
+      "id": "mh-440568",
+      "objectID": 440568,
+      "number": 34,
+      "type": "image",
+      "category": "fallback",
+      "src": "/assets/decks/museum_horizons/mh-440568.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 69443,
+      "sha256": "0f6e330e540e4f864e82db3c5075f0c0ba123494cce4a6ac4dd81757a31a136d",
+      "alt": {
+        "ru": "The Saithwaite Family — Francis Wheatley",
+        "en": "The Saithwaite Family — Francis Wheatley"
+      },
+      "captionLabel": {
+        "ru": "Карта №34",
+        "en": "Card #34"
+      },
+      "title": "The Saithwaite Family",
+      "creditLine": "Gift of Mrs. Charles Wrightsman, 2009",
+      "source": "The Metropolitan Museum of Art Open Access",
+      "sourceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/440568",
+      "imageUrl": "https://images2.metmuseum.org/CRDImages/ep/web-large/DP221178.jpg",
+      "author": "Francis Wheatley",
+      "license": "CC0-1.0",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/440568"
+    },
+    {
+      "id": "mh-626692",
+      "objectID": 626692,
+      "number": 35,
+      "type": "image",
+      "category": "fallback",
+      "src": "/assets/decks/museum_horizons/mh-626692.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 89616,
+      "sha256": "1b7f3c8899d8d90792b44ad4cd335dcf51dd297bb9b199301d5bde4069be89a9",
+      "alt": {
+        "ru": "The Jabach Family — Charles Le Brun",
+        "en": "The Jabach Family — Charles Le Brun"
+      },
+      "captionLabel": {
+        "ru": "Карта №35",
+        "en": "Card #35"
+      },
+      "title": "The Jabach Family",
+      "creditLine": "Purchase, Mrs. Charles Wrightsman Gift, in honor of Keith Christiansen, 2014",
+      "source": "The Metropolitan Museum of Art Open Access",
+      "sourceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/626692",
+      "imageUrl": "https://images2.metmuseum.org/CRDImages/ep/web-large/DP352819.jpg",
+      "author": "Charles Le Brun",
+      "license": "CC0-1.0",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/626692"
+    },
+    {
+      "id": "mh-437586",
+      "objectID": 437586,
+      "number": 36,
+      "type": "image",
+      "category": "fallback",
+      "src": "/assets/decks/museum_horizons/mh-437586.jpg",
+      "mime": "image/jpeg",
+      "sizeBytes": 81917,
+      "sha256": "e15948d5fc172b644c3d0fa67c38b99c94ea91a8f46fcbd9e466b36f644c3e25",
+      "alt": {
+        "ru": "A Country Road — Salomon van Ruysdael",
+        "en": "A Country Road — Salomon van Ruysdael"
+      },
+      "captionLabel": {
+        "ru": "Карта №36",
+        "en": "Card #36"
+      },
+      "title": "A Country Road",
+      "creditLine": "Rogers Fund, 1906",
+      "source": "The Metropolitan Museum of Art Open Access",
+      "sourceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/437586",
+      "imageUrl": "https://images2.metmuseum.org/CRDImages/ep/web-large/DP143152.jpg",
+      "author": "Salomon van Ruysdael",
+      "license": "CC0-1.0",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/437586"
+    }
+  ]
+}

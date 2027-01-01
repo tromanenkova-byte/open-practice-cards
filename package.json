@@ -1,0 +1,17 @@
+{
+  "name": "open-practice-cards-prototype",
+  "version": "0.1.9-alpha",
+  "private": true,
+  "type": "module",
+  "description": "Local-only MVP v0.1.9-alpha for Open Practice Cards (127.0.0.1, zero external dependencies)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test-timeout=12000 --test tests/mvp.test.mjs",
+    "fetch-deck": "node scripts/fetch-museum-deck.mjs"
+  },
+  "dependencies": {}
+}
